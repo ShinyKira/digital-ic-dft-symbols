@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" width="110" height="110">
+  <line x1="0" y1="43" x2="20" y2="43" stroke="#1E293B" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <line x1="0" y1="60" x2="20" y2="60" stroke="#1D4ED8" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <line x1="0" y1="75" x2="20" y2="75" stroke="#0F766E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <line x1="0" y1="90" x2="20" y2="90" stroke="#1E293B" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <line x1="90" y1="47" x2="110" y2="47" stroke="#1E293B" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <rect x="20" y="29" width="70" height="73" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <polyline points="20,84 30,90 20,96" fill="none" stroke="#1E293B" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <text x="26" y="47" font-size="10.5" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#1E293B" text-anchor="start">D</text>
+  <text x="26" y="64" font-size="10.5" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#1D4ED8" text-anchor="start">SI</text>
+  <text x="26" y="79" font-size="10" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#0F766E" text-anchor="start">SE</text>
+  <text x="84" y="51" font-size="10.5" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#1E293B" text-anchor="end">Q</text>
+  <text x="84" y="77" font-size="8.2" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#64748B" text-anchor="end">SDFFS</text>
+  <circle cx="55" cy="24.5" r="4.5" fill="#FFFFFF" stroke="#0F766E" stroke-width="2.0" vector-effect="non-scaling-stroke"/>
+  <line x1="55" y1="0" x2="55" y2="20" stroke="#0F766E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <text x="55" y="40" font-size="8.8" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#0F766E" text-anchor="middle">SN</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 80" width="140" height="80">
+  <line x1="0" y1="26" x2="20" y2="26" stroke="#1E293B" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <line x1="60" y1="26" x2="80" y2="26" stroke="#1E293B" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <line x1="120" y1="26" x2="140" y2="26" stroke="#1E293B" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <line x1="0" y1="66" x2="100" y2="66" stroke="#0F766E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <line x1="40" y1="66" x2="40" y2="56" stroke="#0F766E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <line x1="100" y1="66" x2="100" y2="56" stroke="#0F766E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <rect x="20" y="10" width="40" height="46" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <rect x="80" y="10" width="40" height="46" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <polyline points="35,56 40,48 45,56" fill="none" stroke="#1E293B" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <polyline points="95,56 100,48 105,56" fill="none" stroke="#1E293B" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <text x="25" y="30" font-size="10" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#1E293B" text-anchor="start">D</text>
+  <text x="55" y="30" font-size="10" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#1E293B" text-anchor="end">Q</text>
+  <text x="85" y="30" font-size="10" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#1E293B" text-anchor="start">D</text>
+  <text x="115" y="30" font-size="10" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#1E293B" text-anchor="end">Q</text>
+  <text x="136" y="75" font-size="8.5" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#0F766E" text-anchor="end">2FF SYNC</text>
+</svg>

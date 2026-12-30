@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <line x1="0" y1="34" x2="20" y2="34" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <line x1="0" y1="66" x2="20" y2="66" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <line x1="80" y1="50" x2="100" y2="50" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <line x1="50" y1="0" x2="50" y2="20" stroke="#0F766E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <polygon points="20,20 80,32 80,68 20,80" fill="#ECFEFF" stroke="#0F766E" stroke-width="2.0" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <text x="26" y="38" font-size="10" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#1E293B" text-anchor="start">0</text>
+  <text x="26" y="70" font-size="10" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#1E293B" text-anchor="start">1</text>
+  <text x="54" y="54" font-size="9.5" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#0F766E" text-anchor="middle">Mux</text>
+  <text x="56" y="13" font-size="8.5" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#0F766E" text-anchor="start">IJ</text>
+</svg>
